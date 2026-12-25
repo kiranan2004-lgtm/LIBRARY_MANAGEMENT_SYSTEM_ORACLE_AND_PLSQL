@@ -1,0 +1,14 @@
+# Oracle SQL Developer / Client Logs & Temp Files
+*.log
+*.lst
+*.spool
+*.trc
+*.bak
+*.tmp
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
